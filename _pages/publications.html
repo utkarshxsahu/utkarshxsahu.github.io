@@ -1,36 +1,19 @@
 ---
 layout: archive
-title: "Publications"
+title: Publications
 permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+{% for publication in site.data.publications %}
+  <article class="archive__item">
+    <h2 class="archive__item-title"><a href="{{ publication.paper | escape }}">{{ publication.title | escape }}</a></h2>
+    <p>
+      {{ publication.authors | escape | replace: 'Utkarsh Sahu', '<strong>Utkarsh Sahu</strong>' }}<br>
+      <em>{{ publication.venue | escape }}</em>
+      {% if publication.code %}<br><a href="{{ publication.code | escape }}">Code<span class="sr-only"> for {{ publication.title | escape }}</span></a>{% endif %}
+    </p>
+  </article>
+{% endfor %}
 
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<p><a href="{{ site.author.googlescholar | escape }}">Google Scholar profile</a></p>

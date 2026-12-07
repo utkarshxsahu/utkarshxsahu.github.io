@@ -1,64 +1,34 @@
 ---
-layout: archive
-title: "CV"
+layout: single
+title: CV
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+## Education
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+- **PhD in Computer Science**, University of Oregon · January 2026–present
+- **MS in Computer Science**, University of Oregon · 2025
+- **MSc in Computer Science**, Maharaja Ganga Singh University · 2022
+- **Bachelor of Commerce (Honours)**, University of Delhi · 2020
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+## Research experience
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+**Graduate researcher, KIND Lab** · September 2024–present
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+- Benchmarking social media popularity prediction using multimodal content and temporal interactions.
+- Studying structural patterns in the knowledge of large language models.
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+See my [publications]({{ '/publications/' | relative_url }}) for papers and project links.
+
+## Teaching
+
+Instructor of record and teaching assistant at the University of Oregon. See the [teaching page]({{ '/teaching/' | relative_url }}) for courses and terms.
+
+## Academic service
+
+- Reviewer, The ACM Web Conference (WWW 2027)
+- Reviewer, *Journal of Combinatorial Optimization*
+- Program committee member and reviewer, KDD 2025 Workshop on Machine Learning on Graphs in the Era of Generative Artificial Intelligence
