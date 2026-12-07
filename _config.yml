@@ -27,7 +27,7 @@ author:
   pronouns         : "he/him"
   bio              : "PhD student"
   location         : "Eugene, Oregon, United States"
-  employer         : "University of Georgia (KIND Lab)"
+  employer         : "University of Oregon"
   uri              : # URL
   email            : "utkarsh@uoregon.edu"
 
@@ -159,10 +159,9 @@ analytics:
     tracking_id          :
 
 
-# Optional MapMyVisitors image widget. Set both URLs from your own widget.
+# Optional MapMyVisitors widget script for the published homepage.
 visitor_map:
-  image_url:
-  stats_url:
+  script_url: "https://mapmyvisitors.com/map.js?d=ZwKYNaf8u20oZ-UzLMkHSju80-YS0FiAtJd-H4Yl0Qc&cl=ffffff&w=a"
 
 
 # Reading Files

@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: About Me
+title: Utkarsh Sahu
 description: PhD student in computer science at the University of Oregon.
 author_profile: true
 redirect_from:
@@ -8,11 +8,11 @@ redirect_from:
   - /about.html
 ---
 
-I'm Utkarsh Sahu, a PhD student in the Department of Computer Science at the University of Oregon. I work with [Professor Daniel Lowd](https://ix.cs.uoregon.edu/~lowd/) at the UO ML Lab and am co-advised by [Professor Yu Wang](https://yuwang0103.github.io/) at the [KIND Lab](https://kindlab-fly.github.io/) at the University of Georgia.
+I'm a PhD student in the Department of Computer Science at the University of Oregon. I am advised by [Prof. Daniel Lowd](https://dlowd.com/) at the UOML Lab and co-advised by [Prof. Yu Wang](https://yuwang0103.github.io/) at the [KIND Lab](https://kindlab-fly.github.io/) at the University of Georgia.
 
 ## Research interests
 
-Privacy is my main research interest. I'm also interested in trustworthy AI, including AI safety, and in agentic workflows.
+My primary research interest is privacy in AI, especially in agentic workflows. I'm also interested in AI safety and what makes AI systems trustworthy.
 
 ## News
 
@@ -28,10 +28,10 @@ Privacy is my main research interest. I'm also interested in trustworthy AI, inc
 
 - **[Nov]** [Knowledge Homophily in Large Language Models](https://doi.org/10.1145/3773966.3779394) was accepted at WSDM 2026.
 
-{% if jekyll.environment == "production" and site.visitor_map.image_url and site.visitor_map.stats_url %}
+{% if jekyll.environment == "production" and site.visitor_map.script_url %}
 ## Visitors
 
-<a href="{{ site.visitor_map.stats_url | escape }}"><img src="{{ site.visitor_map.image_url | escape }}" alt="Approximate visitor locations. Open the interactive map and page-view statistics." loading="lazy"></a>
-
-[Page views and visitor map]({{ site.visitor_map.stats_url }})
+<div class="visitor-map">
+  <script id="mapmyvisitors" src="{{ site.visitor_map.script_url | escape }}"></script>
+</div>
 {% endif %}
