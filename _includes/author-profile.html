@@ -173,4 +173,10 @@
       {% endif %}      
     </ul>
   </div>
+  {% if page.url == "/" and jekyll.environment == "production" and site.visitor_map.script_url %}
+    <section class="author__visitor-map" aria-labelledby="visitor-map-title">
+      <h3 id="visitor-map-title">Visitors</h3>
+      <script id="mapmyvisitors" src="{{ site.visitor_map.script_url | escape }}"></script>
+    </section>
+  {% endif %}
 </div>
